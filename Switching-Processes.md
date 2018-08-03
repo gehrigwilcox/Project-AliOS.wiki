@@ -1,5 +1,5 @@
 # Switching Processes
-** This is the steps the kernel takes when it switches processes **
+**This is the steps the kernel takes when it switches processes**
 
 1. The Timer interrupts the currently executing code
 2. The kernel pushes all processor registers onto the stack
