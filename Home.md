@@ -1,4 +1,4 @@
-### Welcome to the Project-AliOS wiki!
+# Welcome to the Project-AliOS wiki!
 
 ## Info
 
